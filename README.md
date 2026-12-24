@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Amna 👋
 
-<!--
-**AmnaIqbal-01/AmnaIqbal-01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer building mobile and web apps**
 
-Here are some ideas to get you started:
+I build native iOS (SwiftUI) and Android (Kotlin) apps, and web applications with React and Laravel. My backend experience helps me design interfaces that work well with the systems behind them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💼 Experience
+- **iOS Developer**: multi-app SwiftUI/UIKit features, white-label apps, payments, maps and App Store releases
+- **Laravel Developer**: REST APIs, SQL optimization, AWS deployment and CI/CD
+
+## 🛠️ Tech Stack
+**Mobile:** Swift · SwiftUI · UIKit · Combine · Kotlin
+
+**Web & Backend:** React · TypeScript · JavaScript · Node.js · Laravel · PHP · Python · FastAPI
+
+**Databases:** PostgreSQL · MySQL · SQLite · Firebase
+
+**Tools & Cloud:** Git · CI/CD · AWS · Linux · Sentry · Postman
+
+## 🎓 Education
+BSc Computer Engineering, Information Technology University (2019 – 2023)
